@@ -1,5 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-	<rect x="10" y="12" width="80" height="18" rx="9"/>
-	<rect x="10" y="70" width="80" height="18" rx="9"/>
-	<path d="M28 34H72L50 49ZM28 66H72L50 51Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 790">
+	<path fill-rule="evenodd" d="M57 0H733A57 57 0 0 1 790 57V733A57 57 0 0 1 733 790H57A57 57 0 0 1 0 733V57A57 57 0 0 1 57 0ZM83 216H707V286H83ZM83 312H707V382H83ZM83 408H707V478H83ZM83 504H707V574H83Z"/>
 </svg>

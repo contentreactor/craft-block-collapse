@@ -1,5 +1,14 @@
 # Release Notes for Block Collapse
 
+## 2.0.1 - 2026-12-17
+
+### Changed
+- The plugin icon now matches the one in the Plugin Store.
+
+### Fixed
+- Collapsed Neo blocks no longer stretch the page. Their hidden fields used to hang below the block,
+  so on screens that hold little besides blocks the scroll bar ran on past the end of the content.
+
 ## 2.0.0 - 2026-10-15
 
 > {warning} Block Collapse is now a Craft plugin rather than a self-bootstrapping module. After
